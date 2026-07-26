@@ -10,6 +10,9 @@
     "start": "cd server && npm start",
     "postinstall": "cd client && npm install && cd ../server && npm install"
   },
+  "dependencies": {
+    "openai": "^5.0.0"
+  },
   "devDependencies": {
     "concurrently": "^9.0.0"
   }
